@@ -11,6 +11,7 @@ Cinar Technology is a group of frameworks and applications for dotNet developers
     * PostgreSQL
     * SQLite
 - Provides database metadata (tables, columns, views, indexes, constraints, etc)
+<code>
     // connect any database
     Database db = new Database(Provider.MySQL, host, dbName, userName, password, 30);
     // get a value from database
@@ -20,6 +21,7 @@ Cinar Technology is a group of frameworks and applications for dotNet developers
     // list tables
     foreach(Table table in db.Tables)
         Console.WriteLine(table.Name);
+</code>
 
 ## Cinar Database Tools
 
