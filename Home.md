@@ -12,15 +12,14 @@ Cinar Technology is a group of frameworks and applications for dotNet developers
     * SQLite
 - Provides database metadata (tables, columns, views, indexes, constraints, etc)
 <code>
-    // connect any database
-    Database db = new Database(Provider.MySQL, host, dbName, userName, password, 30);
-    // get a value from database
-    int lastId = db.Get<int>("SELECT MAX(id) FROM product");
-    // get a full DataTable from database
-    DataTable dt = db.GetDataTable("SELECT id, name FROM contact");
-    // list tables
-    foreach(Table table in db.Tables)
-        Console.WriteLine(table.Name);
+// connect any database
+Database db = new Database(Provider.MySQL, host, dbName, userName, password, 30);
+// get a value from database
+int lastId = db.Get<int>("SELECT MAX(id) FROM product");
+// get a full DataTable from database
+DataTable dt = db.GetDataTable("SELECT id, name FROM contact");
+// list tables
+foreach(Table table in db.Tables) Console.WriteLine(table.Name);
 </code>
 
 ## Cinar Database Tools
