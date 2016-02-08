@@ -6,10 +6,10 @@ Cinar Technology is a group of frameworks and applications for dotNet developers
 
 - A data access layer framework with support for ORM.
 - Provides a common interface for the following RDBMS:
-* MySQL
-* MS SQL Server
-* PostgreSQL
-* SQLite
+    * MySQL
+    * MS SQL Server
+    * PostgreSQL
+    * SQLite
 
 ## Cinar Database Tools
 
